@@ -19,3 +19,6 @@ Thumbs.db
 __pycache__/
 *.pyc
 
+# Local-only Pinterest pins (never upload to website)
+local_pins/
+
