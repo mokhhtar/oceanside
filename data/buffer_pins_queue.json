@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "daily_quota": 3,
+  "pins": [
+    {
+      "id": "pin-01-sensitive-skin-foam-vs-polymer",
+      "image_file": "images/pins/pin-sensitive-skin-foam-vs-polymer-cream.jpg",
+      "image_url": "https://oceansidehairsalon.com/images/pins/pin-sensitive-skin-foam-vs-polymer-cream.jpg",
+      "board_name": "Best Shaving Creams & Wet Shaving",
+      "title": "Sensitive Skin Shaving: Aerosol Foam vs. Polymer Shave Cream",
+      "description": "Why cheap aerosol foam triggers razor burn on sensitive skin — and how fragrance-free polymer & colloidal oatmeal creams create a zero-friction glide barrier. Compare the top 6 INCI-audited formulas + cost-per-year breakdown.",
+      "destination_url": "https://oceansidehairsalon.com/blog/shaving/best-shaving-creams-gels-sensitive-skin/?utm_source=pinterest&utm_medium=social&utm_campaign=daily_pins",
+      "status": "pending",
+      "published_at": null,
+      "buffer_post_id": null
+    },
+    {
+      "id": "pin-02-electric-razor-pulling-dull-vs-fresh",
+      "image_file": "images/pins/pin-electric-razor-pulling-dull-vs-fresh.jpg",
+      "image_url": "https://oceansidehairsalon.com/images/pins/pin-electric-razor-pulling-dull-vs-fresh.jpg",
+      "board_name": "Stop Electric Razor Pulling",
+      "title": "Electric Razor Pulling Hair? 18-Month Dull Foil vs. Fresh OEM Foil",
+      "description": "If your Braun, Philips, or Panasonic shaver tugs stubble or overheats on your neck, micro-chipped blades are usually the cause. See the 60-second fix + exact OEM replacement foil codes (94M, 74S, SH30, SH91).",
+      "destination_url": "https://oceansidehairsalon.com/blog/electric-shavers/electric-razor-pulling-hair/?utm_source=pinterest&utm_medium=social&utm_campaign=daily_pins",
+      "status": "pending",
+      "published_at": null,
+      "buffer_post_id": null
+    },
+    {
+      "id": "pin-03-neck-shaving-against-vs-with-grain",
+      "image_file": "images/pins/pin-neck-shaving-against-vs-with-grain.jpg",
+      "image_url": "https://oceansidehairsalon.com/images/pins/pin-neck-shaving-against-vs-with-grain.jpg",
+      "board_name": "Stop Neck Shaving Irritation",
+      "title": "Stop Neck Razor Burn: Against the Grain vs. With the Grain",
+      "description": "Lower-neck hair often swirls sideways or upward — scraping against the grain slices hair below skin level and triggers red bumps. Learn how to map neck grain + pick the gentlest electric shaver for sensitive necks.",
+      "destination_url": "https://oceansidehairsalon.com/blog/electric-shavers/best-for-neck/?utm_source=pinterest&utm_medium=social&utm_campaign=daily_pins",
+      "status": "pending",
+      "published_at": null,
+      "buffer_post_id": null
+    },
+    {
+      "id": "pin-04-acne-shaving-multiblade-vs-foil",
+      "image_file": "images/pins/pin-acne-shaving-multiblade-vs-foil.jpg",
+      "image_url": "https://oceansidehairsalon.com/images/pins/pin-acne-shaving-multiblade-vs-foil.jpg",
+      "board_name": "Best Shavers for Ingrown hair & Acne",
+      "title": "Shaving Over Acne & Bumps: 5-Blade Cartridge vs. Protective Foil Shaver",
+      "description": "Multi-blade cartridges use lift-and-cut drag that slices active blemishes and causes ingrown hairs. See why a protective micro-foil screen glides cleanly over acne-prone skin without spreading irritation.",
+      "destination_url": "https://oceansidehairsalon.com/blog/electric-shavers/best-for-acne-ingrown-hair/?utm_source=pinterest&utm_medium=social&utm_campaign=daily_pins",
+      "status": "pending",
+      "published_at": null,
+      "buffer_post_id": null
+    },
+    {
+      "id": "pin-05-hard-water-shower-filter-before-after",
+      "image_file": "images/pins/pin-hard-water-shower-filter-before-after.jpg",
+      "image_url": "https://oceansidehairsalon.com/images/pins/pin-hard-water-shower-filter-before-after.jpg",
+      "board_name": "Hard Water Hair Damage & Solutions",
+      "title": "Hard Water Hair Damage: Unfiltered vs. Filtered Shower Water",
+      "description": "Dry, brittle, lifeless hair and flaky scalp? Chlorine and heavy-metal mineral scale coat hair cuticles every shower. Compare NSF-certified shower filters vs. true ion-exchange softeners + annual cartridge costs.",
+      "destination_url": "https://oceansidehairsalon.com/blog/best-shower-filters-water-softeners-hard-water-hair/?utm_source=pinterest&utm_medium=social&utm_campaign=daily_pins",
+      "status": "pending",
+      "published_at": null,
+      "buffer_post_id": null
+    },
+    {
+      "id": "pin-06-chelating-vs-clarifying-shampoo",
+      "image_file": "images/pins/pin-chelating-vs-clarifying-shampoo.jpg",
+      "image_url": "https://oceansidehairsalon.com/images/pins/pin-chelating-vs-clarifying-shampoo.jpg",
+      "board_name": "Hard Water Hair Care",
+      "title": "Hard Water Hair Buildup: Clarifying Shampoo vs. Chelating Shampoo (EDTA)",
+      "description": "Regular clarifying shampoos only strip surface oils — leaving stubborn calcium, iron, and copper bound to your hair shaft. Learn how chelating agents (EDTA & citric acid) lift hard-water minerals and restore shine.",
+      "destination_url": "https://oceansidehairsalon.com/blog/shampoos-that-work-hard-water-hair/?utm_source=pinterest&utm_medium=social&utm_campaign=daily_pins",
+      "status": "pending",
+      "published_at": null,
+      "buffer_post_id": null
+    },
+    {
+      "id": "pin-07-hard-water-shaving-soap-vs-chelated-cream",
+      "image_file": "images/pins/pin-hard-water-shaving-soap-vs-chelated-cream.jpg",
+      "image_url": "https://oceansidehairsalon.com/images/pins/pin-hard-water-shaving-soap-vs-chelated-cream.jpg",
+      "board_name": "Best Shaving Creams & Wet Shaving",
+      "title": "Hard Water Shaving: Basic Tallow Soap vs. Chelated Shave Cream",
+      "description": "Hard tap water minerals react with basic tallow soap to form chalky soap scum and collapsing lather. Compare the best chelated and polymer shaving creams engineered to whip rich, slick cushion in hard water.",
+      "destination_url": "https://oceansidehairsalon.com/blog/shaving/best-shaving-cream-hard-water/?utm_source=pinterest&utm_medium=social&utm_campaign=daily_pins",
+      "status": "pending",
+      "published_at": null,
+      "buffer_post_id": null
+    },
+    {
+      "id": "pin-08-anti-frizz-coastal-humidity-before-after",
+      "image_file": "images/pins/pin-anti-frizz-coastal-humidity-before-after.jpg",
+      "image_url": "https://oceansidehairsalon.com/images/pins/pin-anti-frizz-coastal-humidity-before-after.jpg",
+      "board_name": "Frizzy Hair Solutions & Care",
+      "title": "Coastal Humidity Frizz: Open Cuticle vs. Humidity-Sealed Waves",
+      "description": "High coastal humidity swells open hair cuticles into poofy, undefined frizz within minutes. Compare the top humidity-blocking anti-frizz serums and creams by film-forming polymers, climate performance, and cost per ounce.",
+      "destination_url": "https://oceansidehairsalon.com/blog/best-anti-frizz-products-oceanside/?utm_source=pinterest&utm_medium=social&utm_campaign=daily_pins",
+      "status": "pending",
+      "published_at": null,
+      "buffer_post_id": null
+    },
+    {
+      "id": "pin-09-sensitive-skin-shaving-3-step-routine",
+      "image_file": "images/pins/pin-sensitive-skin-shaving-3-step-routine.jpg",
+      "image_url": "https://oceansidehairsalon.com/images/pins/pin-sensitive-skin-shaving-3-step-routine.jpg",
+      "board_name": "Best Shaving Creams & Wet Shaving",
+      "title": "3-Step Sensitive Skin Shave: Zero Razor Burn Routine",
+      "description": "Save this 3-step routine to stop razor burn fast: 1) 2-minute warm water prep, 2) fragrance-free polymer or colloidal oat glide cream with the grain, 3) cool rinse & alcohol-free barrier balm. Full ingredient guide inside.",
+      "destination_url": "https://oceansidehairsalon.com/blog/shaving/best-shaving-creams-gels-sensitive-skin/?utm_source=pinterest&utm_medium=social&utm_campaign=daily_pins",
+      "status": "pending",
+      "published_at": null,
+      "buffer_post_id": null
+    }
+  ]
+}
