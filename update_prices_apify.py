@@ -145,6 +145,14 @@ PAGES: dict[str, list[str]] = {
         "B002A5OLHQ",
         "B000GHYXG4"
     ],
+    "blog/shaving/best-shaving-creams-gels-sensitive-skin/index.html": [
+        "B0000536EY",
+        "B009WQH8SA",
+        "B00TKOK5KC",
+        "B000HP9M34",
+        "B00O4QAF9C",
+        "B001KWUHXW"
+    ],
 }
 
 
